@@ -1,0 +1,118 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f4f8;
+    display: flex;
+    justify-content: center;
+    padding: 50px 15px;
+}
+
+.container {
+    background: white;
+    width: 100%;
+    max-width: 450px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+.input-area {
+    display: flex;
+    gap: 8px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+button {
+    padding: 12px;
+    border: none;
+    background: #2563eb;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+ul {
+    padding: 0;
+    list-style: none;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
+    margin-top: 10px;
+    background: #f1f5f9;
+    border-radius: 6px;
+}
+
+li.completed span {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.delete-btn {
+    background: #dc2626;
+}
+
+
+
+#taskCount {
+    color: #64748b;
+    font-size: 14px;
+    margin-top: 18px;
+}
+
+.filter-area {
+    display: flex;
+    gap: 8px;
+    margin-top: 15px;
+    flex-wrap: wrap;
+}
+
+.filter-area button {
+    background: #e2e8f0;
+    color: #333;
+}
+
+.filter-area button:hover {
+    background: #cbd5e1;
+}
+
+.task-actions {
+    display: flex;
+    gap: 6px;
+}
+
+.edit-btn {
+    background: #16a34a;
+}
+
+.clear-btn {
+    width: 100%;
+    margin-top: 15px;
+    background: #dc2626;
+}
+
+li span {
+    cursor: pointer;
+    flex: 1;
+    overflow-wrap: anywhere;
+}
